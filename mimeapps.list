@@ -1,0 +1,4 @@
+
+[Default Applications]
+x-scheme-handler/curseforge=CurseForge.desktop
+x-scheme-handler/cfauth=CurseForge.desktop
